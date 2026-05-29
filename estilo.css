@@ -1,0 +1,39 @@
+body{
+    background-color:#949494;
+}
+
+header{
+    background-color:#14625a;
+    color:white;
+    padding:20px;
+    text-align: center;
+}
+
+h1{
+    font-family:Georgia, serif;
+}
+
+h2{
+    color:#00897b;
+    text-align: left;
+}
+
+.w3-card{
+    margin-bottom:20px;
+    background-color: #e7e7e7;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+img{
+    height:250px;
+    object-fit:cover;
+}
+
+footer{
+    background-color:#385855;
+    color:white;
+    padding:10px;
+    text-align: center;
+    font-size: small;
+}
